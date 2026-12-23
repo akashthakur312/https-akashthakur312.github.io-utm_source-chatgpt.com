@@ -1,1 +1,1 @@
-# https-akashthakur312.github.io-utm_source-chatgpt.com
+<meta name="google-site-verification" content="osO5MWKMdIvr-rR_49OTaeAjxOhzJvTaGibWRDIm9dk" />
